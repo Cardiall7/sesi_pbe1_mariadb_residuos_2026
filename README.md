@@ -17,7 +17,7 @@ Sistema desenvolvido para a Prefeitura de Amparo, com o objetivo de monitorar po
 
 ## Diagrama de Classes
 
-![Diagrama de Classes](./backend_residuos/docs/der_residuos.png)
+![Diagrama de Classes](./der_residuos.png)
 
 ## Funcionalidades
 
@@ -30,40 +30,40 @@ Sistema desenvolvido para a Prefeitura de Amparo, com o objetivo de monitorar po
 
 ### Cadastro de usuário
 
-![Cadastro de usuário](./backend_residuos/docs/cadastrar_usuarios.png)
+![Cadastro de usuário](./cadastrar_usuarios.png)
 
 ### Listagem de usuários
 
-![Listagem de usuários](./backend_residuos/docs/listar_usuarios.png)
+![Listagem de usuários](./listar_usuarios.png)
 
 ### Alteração de usuário
 
-![Alteração de usuário](./backend_residuos/docs/alterar_usuarios.png)
+![Alteração de usuário](./alterar_usuarios.png)
 
 ### Exclusão de usuário
 
-![Exclusão de usuário](./backend_residuos/docs/excluir_usuarios.png)
+![Exclusão de usuário](./excluir_usuarios.png)
 
 ### Login
 
-![Login](./backend_residuos/docs/login.png)
+![Login](./login.png)
 
 ### Cadastro de ocorrência
 
-![Cadastro de ocorrência](./backend_residuos/docs/cadastrar_ocorrencias.png)
+![Cadastro de ocorrência](./docs/cadastrar_ocorrencias.png)
 
 ### Listagem de ocorrências
 
-![Listagem de ocorrências](./backend_residuos/docs/listar_ocorrencias.png)
+![Listagem de ocorrências](./listar_ocorrencias.png)
 
 ### Alteração de ocorrência
 
-![Alteração de ocorrência](./backend_residuos/docs/alterar_ocorrencias.png)
+![Alteração de ocorrência](./alterar_ocorrencias.png)
 
 ### Exclusão de ocorrência
 
-![Exclusão de ocorrência](./backend_residuos/docs/excluir_ocorrencias.png)
+![Exclusão de ocorrência](./excluir_ocorrencias.png)
 
 ### Resumo de ocorrências tratadas
 
-![Resumo de ocorrências](./backend_residuos/docs/resumo.png)
+![Resumo de ocorrências](./resumo.png)
